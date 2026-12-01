@@ -1,0 +1,4 @@
+build/
+results_quick/
+plots_quick/
+*.exe
